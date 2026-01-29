@@ -53,12 +53,12 @@
     "not op_mini all"
   ],
   "devDependencies": {
-    "@babel/cli": "^7.2.3",
+    "@babel/cli": "^7.28.6",
     "@bit/joshk.jotils.get-random-color": "^2.0.8",
     "prettier": "^1.18.2",
     "react": "^16.8.6",
     "react-dom": "^16.8.6",
-    "react-scripts": "^3.1.1"
+    "react-scripts": "^5.0.1"
   },
   "peerDependencies": {
     "react": "^16.8.6",
